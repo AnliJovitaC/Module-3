@@ -16,15 +16,10 @@ To write a Python program that filters out and returns all elements from a list 
 ## 🧾 Program
 ```
 import re
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner'] 
 
-l1 = []
-items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+print([w for w in items if re.match(r'^[^e]+$', w)])
 
-for i in items:
-    if not re.search(r"e", i):
-        l1.append(i)
-
-print(l1)
 ```
 ## Output
 ```
